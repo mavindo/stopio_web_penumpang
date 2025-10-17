@@ -1,0 +1,7 @@
+{
+  "recentSearches": ["Jakarta → Bandung", "Surabaya → Malang"],
+  "promotions": [
+    {"id": "promo1", "title": "Diskon 20% untuk rute tertentu"},
+    {"id": "promo2", "title": "Gratis bagasi tambahan"}
+  ]
+}

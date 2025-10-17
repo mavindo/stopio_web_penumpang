@@ -1,0 +1,17 @@
+{
+  "userId": "demo_user_001",
+  "email": "demo@example.com",
+  "phoneNumber": "+6281234567890",
+  "firstName": "Demo",
+  "lastName": "User",
+  "dateOfBirth": "1990-01-01T00:00:00.000Z",
+  "gender": "other",
+  "profileImageUrl": null,
+  "preferredLanguage": "indonesian",
+  "notificationPreference": "all",
+  "emailNotifications": true,
+  "smsNotifications": false,
+  "pushNotifications": true,
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "updatedAt": "2024-01-01T00:00:00.000Z"
+}

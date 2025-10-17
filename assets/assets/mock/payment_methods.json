@@ -1,0 +1,84 @@
+[
+  {
+    "id": "credit_card",
+    "name": "Credit Card",
+    "description": "Pay with Visa, Mastercard, or other credit cards",
+    "type": "creditCard",
+    "iconUrl": "assets/icons/credit_card.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingFee": 2500,
+    "processingTimeMinutes": 1
+  },
+  {
+    "id": "debit_card",
+    "name": "Debit Card",
+    "description": "Pay with your debit card",
+    "type": "debitCard",
+    "iconUrl": "assets/icons/debit_card.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingFee": 1500,
+    "processingTimeMinutes": 1
+  },
+  {
+    "id": "gopay",
+    "name": "GoPay",
+    "description": "Pay with GoPay e-wallet",
+    "type": "eWallet",
+    "iconUrl": "assets/icons/gopay.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 0
+  },
+  {
+    "id": "ovo",
+    "name": "OVO",
+    "description": "Pay with OVO e-wallet",
+    "type": "eWallet",
+    "iconUrl": "assets/icons/ovo.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 0
+  },
+  {
+    "id": "dana",
+    "name": "DANA",
+    "description": "Pay with DANA e-wallet",
+    "type": "eWallet",
+    "iconUrl": "assets/icons/dana.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 0
+  },
+  {
+    "id": "bank_bca",
+    "name": "BCA Transfer",
+    "description": "Transfer from BCA bank account",
+    "type": "bankTransfer",
+    "iconUrl": "assets/icons/bca.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 15
+  },
+  {
+    "id": "bank_mandiri",
+    "name": "Mandiri Transfer",
+    "description": "Transfer from Mandiri bank account",
+    "type": "bankTransfer",
+    "iconUrl": "assets/icons/mandiri.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 15
+  },
+  {
+    "id": "cash",
+    "name": "Cash",
+    "description": "Pay with cash at the terminal",
+    "type": "cash",
+    "iconUrl": "assets/icons/cash.png",
+    "isActive": true,
+    "supportedCurrencies": ["IDR"],
+    "processingTimeMinutes": 0
+  }
+]

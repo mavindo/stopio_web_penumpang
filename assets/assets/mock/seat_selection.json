@@ -1,0 +1,88 @@
+{
+  "seatLayouts": {
+    "primajasa-001": {
+      "rows": 12,
+      "columns": 5,
+      "seats": [
+        {"id": "A1", "seatNumber": "1A", "type": 0, "status": 0, "price": 180000, "row": 1, "column": 1},
+        {"id": "B1", "seatNumber": "1B", "type": 0, "status": 0, "price": 180000, "row": 1, "column": 2},
+        {"id": "C1", "seatNumber": "1C", "type": 0, "status": 0, "price": 180000, "row": 1, "column": 3},
+        {"id": "D1", "seatNumber": "1D", "type": 0, "status": 0, "price": 180000, "row": 1, "column": 4},
+        {"id": "E1", "seatNumber": "1E", "type": 0, "status": 0, "price": 180000, "row": 1, "column": 5},
+        {"id": "A2", "seatNumber": "2A", "type": 0, "status": 0, "price": 180000, "row": 2, "column": 1},
+        {"id": "B2", "seatNumber": "2B", "type": 0, "status": 0, "price": 180000, "row": 2, "column": 2},
+        {"id": "C2", "seatNumber": "2C", "type": 0, "status": 0, "price": 180000, "row": 2, "column": 3},
+        {"id": "D2", "seatNumber": "2D", "type": 0, "status": 0, "price": 180000, "row": 2, "column": 4},
+        {"id": "E2", "seatNumber": "2E", "type": 0, "status": 0, "price": 180000, "row": 2, "column": 5},
+        {"id": "A3", "seatNumber": "3A", "type": 1, "status": 0, "price": 220000, "row": 3, "column": 1},
+        {"id": "B3", "seatNumber": "3B", "type": 1, "status": 0, "price": 220000, "row": 3, "column": 2},
+        {"id": "C3", "seatNumber": "3C", "type": 1, "status": 0, "price": 220000, "row": 3, "column": 3},
+        {"id": "D3", "seatNumber": "3D", "type": 1, "status": 0, "price": 220000, "row": 3, "column": 4},
+        {"id": "E3", "seatNumber": "3E", "type": 1, "status": 0, "price": 220000, "row": 3, "column": 5},
+        {"id": "A4", "seatNumber": "4A", "type": 1, "status": 0, "price": 220000, "row": 4, "column": 1},
+        {"id": "B4", "seatNumber": "4B", "type": 1, "status": 0, "price": 220000, "row": 4, "column": 2},
+        {"id": "C4", "seatNumber": "4C", "type": 1, "status": 0, "price": 220000, "row": 4, "column": 3},
+        {"id": "D4", "seatNumber": "4D", "type": 1, "status": 0, "price": 220000, "row": 4, "column": 4},
+        {"id": "E4", "seatNumber": "4E", "type": 1, "status": 0, "price": 220000, "row": 4, "column": 5},
+        {"id": "A5", "seatNumber": "5A", "type": 2, "status": 0, "price": 280000, "row": 5, "column": 1},
+        {"id": "B5", "seatNumber": "5B", "type": 2, "status": 0, "price": 280000, "row": 5, "column": 2},
+        {"id": "C5", "seatNumber": "5C", "type": 2, "status": 0, "price": 280000, "row": 5, "column": 3},
+        {"id": "D5", "seatNumber": "5D", "type": 2, "status": 0, "price": 280000, "row": 5, "column": 4},
+        {"id": "E5", "seatNumber": "5E", "type": 2, "status": 0, "price": 280000, "row": 5, "column": 5},
+        {"id": "A6", "seatNumber": "6A", "type": 2, "status": 0, "price": 280000, "row": 6, "column": 1},
+        {"id": "B6", "seatNumber": "6B", "type": 2, "status": 0, "price": 280000, "row": 6, "column": 2},
+        {"id": "C6", "seatNumber": "6C", "type": 2, "status": 0, "price": 280000, "row": 6, "column": 3},
+        {"id": "D6", "seatNumber": "6D", "type": 2, "status": 0, "price": 280000, "row": 6, "column": 4},
+        {"id": "E6", "seatNumber": "6E", "type": 2, "status": 0, "price": 280000, "row": 6, "column": 5},
+        {"id": "A7", "seatNumber": "7A", "type": 3, "status": 0, "price": 350000, "row": 7, "column": 1},
+        {"id": "B7", "seatNumber": "7B", "type": 3, "status": 0, "price": 350000, "row": 7, "column": 2},
+        {"id": "C7", "seatNumber": "7C", "type": 3, "status": 0, "price": 350000, "row": 7, "column": 3},
+        {"id": "D7", "seatNumber": "7D", "type": 3, "status": 0, "price": 350000, "row": 7, "column": 4},
+        {"id": "E7", "seatNumber": "7E", "type": 3, "status": 0, "price": 350000, "row": 7, "column": 5},
+        {"id": "A8", "seatNumber": "8A", "type": 3, "status": 0, "price": 350000, "row": 8, "column": 1},
+        {"id": "B8", "seatNumber": "8B", "type": 3, "status": 0, "price": 350000, "row": 8, "column": 2},
+        {"id": "C8", "seatNumber": "8C", "type": 3, "status": 0, "price": 350000, "row": 8, "column": 3},
+        {"id": "D8", "seatNumber": "8D", "type": 3, "status": 0, "price": 350000, "row": 8, "column": 4},
+        {"id": "E8", "seatNumber": "8E", "type": 3, "status": 0, "price": 350000, "row": 8, "column": 5},
+        {"id": "A9", "seatNumber": "9A", "type": 0, "status": 2, "price": 180000, "row": 9, "column": 1},
+        {"id": "B9", "seatNumber": "9B", "type": 0, "status": 2, "price": 180000, "row": 9, "column": 2},
+        {"id": "C9", "seatNumber": "9C", "type": 0, "status": 2, "price": 180000, "row": 9, "column": 3},
+        {"id": "D9", "seatNumber": "9D", "type": 0, "status": 2, "price": 180000, "row": 9, "column": 4},
+        {"id": "E9", "seatNumber": "9E", "type": 0, "status": 2, "price": 180000, "row": 9, "column": 5},
+        {"id": "A10", "seatNumber": "10A", "type": 0, "status": 2, "price": 180000, "row": 10, "column": 1},
+        {"id": "B10", "seatNumber": "10B", "type": 0, "status": 2, "price": 180000, "row": 10, "column": 2},
+        {"id": "C10", "seatNumber": "10C", "type": 0, "status": 2, "price": 180000, "row": 10, "column": 3},
+        {"id": "D10", "seatNumber": "10D", "type": 0, "status": 2, "price": 180000, "row": 10, "column": 4},
+        {"id": "E10", "seatNumber": "10E", "type": 0, "status": 2, "price": 180000, "row": 10, "column": 5},
+        {"id": "A11", "seatNumber": "11A", "type": 0, "status": 3, "price": 180000, "row": 11, "column": 1},
+        {"id": "B11", "seatNumber": "11B", "type": 0, "status": 3, "price": 180000, "row": 11, "column": 2},
+        {"id": "C11", "seatNumber": "11C", "type": 0, "status": 3, "price": 180000, "row": 11, "column": 3},
+        {"id": "D11", "seatNumber": "11D", "type": 0, "status": 3, "price": 180000, "row": 11, "column": 4},
+        {"id": "E11", "seatNumber": "11E", "type": 0, "status": 3, "price": 180000, "row": 11, "column": 5},
+        {"id": "A12", "seatNumber": "12A", "type": 0, "status": 3, "price": 180000, "row": 12, "column": 1},
+        {"id": "B12", "seatNumber": "12B", "type": 0, "status": 3, "price": 180000, "row": 12, "column": 2},
+        {"id": "C12", "seatNumber": "12C", "type": 0, "status": 3, "price": 180000, "row": 12, "column": 3},
+        {"id": "D12", "seatNumber": "12D", "type": 0, "status": 3, "price": 180000, "row": 12, "column": 4},
+        {"id": "E12", "seatNumber": "12E", "type": 0, "status": 3, "price": 180000, "row": 12, "column": 5}
+      ],
+      "blocks": [
+        {"type": "driver", "startRow": 1, "endRow": 1, "startColumn": 1, "endColumn": 1},
+        {"type": "aisle", "startRow": 1, "endRow": 12, "startColumn": 3, "endColumn": 3},
+        {"type": "entrance", "startRow": 12, "endRow": 12, "startColumn": 2, "endColumn": 4},
+        {"type": "toilet", "startRow": 11, "endRow": 12, "startColumn": 5, "endColumn": 5}
+      ]
+    }
+  },
+  "seatPricing": {
+    "primajasa-001": {
+      "standardPrice": 180000,
+      "premiumPrice": 220000,
+      "vipPrice": 280000,
+      "sleeperPrice": 350000,
+      "currency": "IDR"
+    }
+  },
+  "reservedSeats": {
+    "primajasa-001": ["A9", "B9", "C9", "D9", "E9", "A10", "B10", "C10", "D10", "E10"]
+  }
+}

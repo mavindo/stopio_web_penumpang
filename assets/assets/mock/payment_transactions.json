@@ -1,0 +1,68 @@
+[
+  {
+    "id": "TXN123456789",
+    "bookingId": "BK123456789",
+    "userId": "user123",
+    "paymentInfo": {
+      "paymentMethod": {
+        "id": "gopay",
+        "name": "GoPay",
+        "description": "Pay with GoPay e-wallet",
+        "type": "eWallet",
+        "iconUrl": "assets/icons/gopay.png",
+        "isActive": true,
+        "supportedCurrencies": ["IDR"],
+        "processingTimeMinutes": 0
+      },
+      "eWalletInfo": {
+        "phoneNumber": "+6281234567890",
+        "provider": "gopay"
+      },
+      "amount": 150000,
+      "currency": "IDR"
+    },
+    "status": "completed",
+    "createdAt": "2024-01-10T10:00:00.000Z",
+    "processedAt": "2024-01-10T10:00:30.000Z",
+    "completedAt": "2024-01-10T10:01:00.000Z",
+    "transactionId": "GP123456789",
+    "metadata": {
+      "gateway": "gopay",
+      "version": "1.0.0"
+    }
+  },
+  {
+    "id": "TXN987654321",
+    "bookingId": "BK123456789",
+    "userId": "user123",
+    "paymentInfo": {
+      "paymentMethod": {
+        "id": "credit_card",
+        "name": "Credit Card",
+        "description": "Pay with Visa, Mastercard, or other credit cards",
+        "type": "creditCard",
+        "iconUrl": "assets/icons/credit_card.png",
+        "isActive": true,
+        "supportedCurrencies": ["IDR"],
+        "processingFee": 2500,
+        "processingTimeMinutes": 1
+      },
+      "creditCardInfo": {
+        "cardNumber": "4111111111111111",
+        "expiryMonth": "12",
+        "expiryYear": "25",
+        "cvv": "123",
+        "cardholderName": "John Doe",
+        "cardType": "visa"
+      },
+      "amount": 152500,
+      "currency": "IDR"
+    },
+    "status": "pending",
+    "createdAt": "2024-01-10T11:00:00.000Z",
+    "metadata": {
+      "gateway": "midtrans",
+      "version": "1.0.0"
+    }
+  }
+]

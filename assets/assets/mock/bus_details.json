@@ -1,0 +1,172 @@
+{
+  "busDetails": {
+    "primajasa-001": {
+      "id": "primajasa-001",
+      "busName": "Primajasa Executive",
+      "operator": "Primajasa",
+      "busClass": "Executive",
+      "departureTime": "08:00",
+      "arrivalTime": "14:30",
+      "duration": "6h 30m",
+      "price": 180000,
+      "originalPrice": 200000,
+      "availableSeats": 28,
+      "totalSeats": 32,
+      "amenities": ["WiFi", "AC", "USB Charging", "Snacks", "Entertainment", "Blanket", "Reading Light", "Reclining Seat"],
+      "rating": 4.5,
+      "reviewCount": 1247,
+      "photos": [
+        "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800",
+        "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+      ],
+      "route": {
+        "origin": "Jakarta",
+        "destination": "Surabaya",
+        "stops": [
+          {
+            "name": "Jakarta Central Station",
+            "address": "Jl. Stasiun Senen, Jakarta Pusat",
+            "arrivalTime": "08:00",
+            "departureTime": "08:00",
+            "isPickupPoint": true,
+            "isDropoffPoint": true,
+            "stopDuration": 0
+          },
+          {
+            "name": "Cirebon Rest Area",
+            "address": "KM 189 Tol Cikampek, Cirebon",
+            "arrivalTime": "10:30",
+            "departureTime": "10:45",
+            "isPickupPoint": false,
+            "isDropoffPoint": false,
+            "stopDuration": 15
+          },
+          {
+            "name": "Semarang Terminal",
+            "address": "Jl. Pahlawan, Semarang",
+            "arrivalTime": "12:15",
+            "departureTime": "12:30",
+            "isPickupPoint": true,
+            "isDropoffPoint": true,
+            "stopDuration": 15
+          },
+          {
+            "name": "Surabaya Central Station",
+            "address": "Jl. Pasar Turi, Surabaya",
+            "arrivalTime": "14:30",
+            "departureTime": "14:30",
+            "isPickupPoint": true,
+            "isDropoffPoint": true,
+            "stopDuration": 0
+          }
+        ],
+        "totalDistance": 720.5,
+        "estimatedDuration": "6h 30m"
+      },
+      "specifications": {
+        "busType": "Double Decker",
+        "manufacturer": "Mercedes-Benz",
+        "model": "OH 1626",
+        "year": 2022,
+        "plateNumber": "B 1234 ABC",
+        "seatConfig": {
+          "totalSeats": 32,
+          "layout": "2-2 Executive Seats",
+          "hasToilet": true,
+          "hasSleeper": false,
+          "seatTypes": {
+            "Executive": 32
+          }
+        },
+        "safetyFeatures": {
+          "hasCCTV": true,
+          "hasGPS": true,
+          "hasFireExtinguisher": true,
+          "hasFirstAid": true,
+          "hasEmergencyExit": true,
+          "certifications": ["ISO 9001", "Safety Standard 2022", "Eco-Friendly"]
+        }
+      },
+      "reviews": [
+        {
+          "id": "review-001",
+          "userName": "Ahmad Rahman",
+          "userAvatar": "https://randomuser.me/api/portraits/men/1.jpg",
+          "rating": 5,
+          "comment": "Very comfortable bus with excellent service. The WiFi was fast and the seats were very spacious. Highly recommended!",
+          "date": "2024-10-01T10:00:00Z",
+          "photos": [],
+          "aspects": ["Comfort", "Service", "Cleanliness"]
+        },
+        {
+          "id": "review-002",
+          "userName": "Siti Nurhaliza",
+          "userAvatar": "https://randomuser.me/api/portraits/women/2.jpg",
+          "rating": 4,
+          "comment": "Good experience overall. The AC was working well and the entertainment system was decent. Only minor issue with the snack quality.",
+          "date": "2024-09-28T14:30:00Z",
+          "photos": [],
+          "aspects": ["Comfort", "Entertainment", "Food"]
+        },
+        {
+          "id": "review-003",
+          "userName": "Budi Santoso",
+          "userAvatar": "https://randomuser.me/api/portraits/men/3.jpg",
+          "rating": 5,
+          "comment": "Amazing journey! The driver was professional and the bus was very clean. Will definitely book again.",
+          "date": "2024-09-25T09:15:00Z",
+          "photos": [],
+          "aspects": ["Driver", "Cleanliness", "Service"]
+        }
+      ],
+      "operatorInfo": {
+        "name": "Primajasa",
+        "logo": "https://example.com/primajasa-logo.png",
+        "description": "Primajasa is Indonesia's leading bus transportation company with over 30 years of experience providing safe and comfortable travel services across Java and Bali.",
+        "phone": "+62 21 1234 5678",
+        "email": "info@primajasa.com",
+        "website": "https://www.primajasa.com",
+        "experienceYears": 35,
+        "fleetSize": 250,
+        "operatorRating": 4.6,
+        "routes": ["Jakarta-Surabaya", "Jakarta-Yogyakarta", "Jakarta-Bandung", "Jakarta-Semarang"],
+        "certifications": ["ISO 9001", "Safety Excellence", "Customer Satisfaction Award 2023"]
+      },
+      "policies": {
+        "cancellation": {
+          "isAllowed": true,
+          "hoursBeforeDeparture": 24,
+          "cancellationFee": 25000,
+          "description": "Cancellation is allowed up to 24 hours before departure with a fee of Rp 25,000"
+        },
+        "refund": {
+          "isAvailable": true,
+          "processingTime": "3-5 business days",
+          "processingFee": 5000,
+          "description": "Refunds are processed within 3-5 business days with a processing fee of Rp 5,000"
+        },
+        "baggage": {
+          "freeWeight": 20,
+          "maxWeight": 30,
+          "extraWeightFee": 10000,
+          "restrictions": ["No flammable items", "Maximum 2 bags per passenger", "Valuables must be carried personally"]
+        },
+        "terms": [
+          "Passengers must arrive 30 minutes before departure",
+          "Valid ID required for boarding",
+          "Children under 3 years travel free",
+          "Smoking is strictly prohibited"
+        ],
+        "restrictions": [
+          "No outside food or drinks allowed",
+          "Pets are not permitted",
+          "Loud music must be kept at minimum volume"
+        ]
+      },
+      "isBookingAvailable": true,
+      "hasFlexiblePickup": false,
+      "isHybridRoute": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "tripId": "TRIP123",
+  "status": "inTransit",
+  "currentLocation": {
+    "latitude": -6.4,
+    "longitude": 107.2,
+    "address": "En route to Bandung",
+    "timestamp": "2024-01-15T10:30:00Z"
+  },
+  "progress": 0.6,
+  "delay": 900,
+  "recentEvents": [
+    {
+      "id": "event1",
+      "type": "departure",
+      "title": "Departed on time",
+      "description": "Bus departed from Jakarta Central Terminal",
+      "timestamp": "2024-01-15T09:00:00Z",
+      "location": {
+        "latitude": -6.2088,
+        "longitude": 106.8456,
+        "address": "Jakarta Central Terminal",
+        "timestamp": "2024-01-15T09:00:00Z"
+      }
+    }
+  ],
+  "lastUpdated": "2024-01-15T10:30:00Z",
+  "nextStop": "Bandung Terminal",
+  "estimatedArrival": "2024-01-15T11:45:00Z"
+}

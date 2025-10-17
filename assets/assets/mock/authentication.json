@@ -1,0 +1,70 @@
+{
+  "auth_responses": [
+    {
+      "phoneNumber": "+6281234567890",
+      "response": {
+        "success": true,
+        "message": "OTP sent successfully",
+        "otpToken": "mock_otp_token_12345"
+      }
+    },
+    {
+      "phoneNumber": "+6281234567891",
+      "response": {
+        "success": true,
+        "message": "OTP sent successfully",
+        "otpToken": "mock_otp_token_67890"
+      }
+    }
+  ],
+  "otp_verifications": [
+    {
+      "otpToken": "mock_otp_token_12345",
+      "otpCode": "123456",
+      "response": {
+        "success": true,
+        "message": "OTP verified successfully",
+        "user": {
+          "id": "user_001",
+          "phoneNumber": "+6281234567890",
+          "name": "John Doe",
+          "email": "john.doe@example.com",
+          "isVerified": true,
+          "createdAt": "2024-01-01T00:00:00.000Z"
+        },
+        "sessionToken": "mock_session_token_abc123"
+      }
+    },
+    {
+      "otpToken": "mock_otp_token_67890",
+      "otpCode": "654321",
+      "response": {
+        "success": true,
+        "message": "OTP verified successfully",
+        "user": {
+          "id": "user_002",
+          "phoneNumber": "+6281234567891",
+          "name": "Jane Smith",
+          "email": "jane.smith@example.com",
+          "isVerified": true,
+          "createdAt": "2024-01-02T00:00:00.000Z"
+        },
+        "sessionToken": "mock_session_token_def456"
+      }
+    }
+  ],
+  "error_responses": {
+    "invalid_phone": {
+      "success": false,
+      "message": "Nomor telepon tidak valid"
+    },
+    "invalid_otp": {
+      "success": false,
+      "message": "Kode OTP tidak valid"
+    },
+    "rate_limit": {
+      "success": false,
+      "message": "Terlalu banyak permintaan. Coba lagi nanti."
+    }
+  }
+}

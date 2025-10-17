@@ -1,0 +1,141 @@
+{
+  "pickupRoutes": [
+    {
+      "id": "route001",
+      "name": "Jakarta to Bandung Express",
+      "description": "High-speed route with multiple pickup options",
+      "basePrice": 50000,
+      "additionalDistancePrice": 5000,
+      "maxDistanceKm": 50,
+      "allowsFlexiblePickup": true,
+      "pickupPoints": [
+        {
+          "id": "fp001",
+          "name": "Terminal Lebak Bulus",
+          "address": "Jl. Lebak Bulus Raya No. 1, Lebak Bulus, Cilandak, Jakarta Selatan",
+          "city": "Jakarta",
+          "latitude": -6.2893,
+          "longitude": 106.7842,
+          "pickupTime": "2024-01-15T08:00:00Z",
+          "latestPickupTime": "2024-01-15T08:30:00Z",
+          "isAvailable": true,
+          "notes": "Main terminal with parking facilities",
+          "distanceFromOrigin": 0,
+          "availableRoutes": ["route001", "route002"]
+        },
+        {
+          "id": "fp002",
+          "name": "Stasiun Gambir",
+          "address": "Jl. Medan Merdeka Timur No. 1, Gambir, Jakarta Pusat",
+          "city": "Jakarta",
+          "latitude": -6.1767,
+          "longitude": 106.8227,
+          "pickupTime": "2024-01-15T08:30:00Z",
+          "latestPickupTime": "2024-01-15T09:00:00Z",
+          "isAvailable": true,
+          "notes": "Central station pickup point",
+          "distanceFromOrigin": 5.2,
+          "availableRoutes": ["route001"]
+        },
+        {
+          "id": "fp003",
+          "name": "BSD City Center",
+          "address": "Jl. BSD Grand Boulevard, BSD City, Tangerang",
+          "city": "Tangerang",
+          "latitude": -6.2847,
+          "longitude": 106.6687,
+          "pickupTime": "2024-01-15T09:00:00Z",
+          "latestPickupTime": "2024-01-15T09:30:00Z",
+          "isAvailable": true,
+          "notes": "Modern city center pickup",
+          "distanceFromOrigin": 15.8,
+          "availableRoutes": ["route001", "route003"]
+        },
+        {
+          "id": "fp004",
+          "name": "Cibinong City Mall",
+          "address": "Jl. Tegar Beriman No. 1, Cibinong, Bogor",
+          "city": "Bogor",
+          "latitude": -6.4817,
+          "longitude": 106.8519,
+          "pickupTime": "2024-01-15T09:30:00Z",
+          "latestPickupTime": "2024-01-15T10:00:00Z",
+          "isAvailable": true,
+          "notes": "Shopping mall entrance",
+          "distanceFromOrigin": 25.3,
+          "availableRoutes": ["route001"]
+        },
+        {
+          "id": "fp005",
+          "name": "Sentul City",
+          "address": "Jl. MH Thamrin, Sentul City, Bogor",
+          "city": "Bogor",
+          "latitude": -6.5206,
+          "longitude": 106.8547,
+          "pickupTime": "2024-01-15T10:00:00Z",
+          "latestPickupTime": "2024-01-15T10:30:00Z",
+          "isAvailable": true,
+          "notes": "Residential area pickup point",
+          "distanceFromOrigin": 35.7,
+          "availableRoutes": ["route001", "route004"]
+        }
+      ]
+    },
+    {
+      "id": "route002",
+      "name": "Jakarta to Surabaya Premium",
+      "description": "Long-distance route with premium pickup options",
+      "basePrice": 150000,
+      "additionalDistancePrice": 10000,
+      "maxDistanceKm": 100,
+      "allowsFlexiblePickup": true,
+      "pickupPoints": [
+        {
+          "id": "fp006",
+          "name": "Bandara Soekarno-Hatta",
+          "address": "Jl. Bandara Internasional Soekarno-Hatta, Tangerang",
+          "city": "Tangerang",
+          "latitude": -6.1256,
+          "longitude": 106.6559,
+          "pickupTime": "2024-01-15T06:00:00Z",
+          "latestPickupTime": "2024-01-15T07:00:00Z",
+          "isAvailable": true,
+          "notes": "International airport terminal 2",
+          "distanceFromOrigin": 20.5,
+          "availableRoutes": ["route002"]
+        },
+        {
+          "id": "fp007",
+          "name": "Hotel Borobudur Jakarta",
+          "address": "Jl. Lapangan Banteng Selatan No. 1, Jakarta Pusat",
+          "city": "Jakarta",
+          "latitude": -6.1702,
+          "longitude": 106.8217,
+          "pickupTime": "2024-01-15T07:00:00Z",
+          "latestPickupTime": "2024-01-15T08:00:00Z",
+          "isAvailable": true,
+          "notes": "Luxury hotel pickup service",
+          "distanceFromOrigin": 2.1,
+          "availableRoutes": ["route002", "route003"]
+        }
+      ]
+    }
+  ],
+  "customPickupValidation": {
+    "maxDistanceKm": 50,
+    "allowedAreas": [
+      {
+        "name": "Jakarta Area",
+        "centerLat": -6.2088,
+        "centerLng": 106.8456,
+        "radiusKm": 30
+      },
+      {
+        "name": "Bogor Area",
+        "centerLat": -6.5963,
+        "centerLng": 106.7972,
+        "radiusKm": 20
+      }
+    ]
+  }
+}
