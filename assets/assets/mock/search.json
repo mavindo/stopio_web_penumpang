@@ -15,7 +15,11 @@
       "rating": 4.5,
       "isBookingAvailable": true,
       "hasFlexiblePickup": true,
-      "isHybridRoute": false
+      "isHybridRoute": false,
+      "latitude": -6.2088,
+      "longitude": 106.8456,
+      "imageUrl": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400&h=200&fit=crop",
+      "etaToPickup": "15 min"
     },
     {
       "id": "bus_002",
@@ -32,7 +36,11 @@
       "rating": 4.7,
       "isBookingAvailable": true,
       "hasFlexiblePickup": false,
-      "isHybridRoute": true
+      "isHybridRoute": true,
+      "latitude": -6.1988,
+      "longitude": 106.8356,
+      "imageUrl": "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400&h=200&fit=crop",
+      "etaToPickup": "8 min"
     },
     {
       "id": "bus_003",
@@ -49,7 +57,11 @@
       "rating": 4.2,
       "isBookingAvailable": true,
       "hasFlexiblePickup": true,
-      "isHybridRoute": false
+      "isHybridRoute": false,
+      "latitude": -6.2188,
+      "longitude": 106.8556,
+      "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=200&fit=crop",
+      "etaToPickup": "22 min"
     },
     {
       "id": "bus_004",
@@ -66,7 +78,11 @@
       "rating": 4.8,
       "isBookingAvailable": true,
       "hasFlexiblePickup": false,
-      "isHybridRoute": true
+      "isHybridRoute": true,
+      "latitude": -6.1888,
+      "longitude": 106.8256,
+      "imageUrl": "https://images.unsplash.com/photo-1549924231-f129b911e442?w=400&h=200&fit=crop",
+      "etaToPickup": "12 min"
     },
     {
       "id": "bus_005",
@@ -83,7 +99,11 @@
       "rating": 4.3,
       "isBookingAvailable": true,
       "hasFlexiblePickup": true,
-      "isHybridRoute": false
+      "isHybridRoute": false,
+      "latitude": -6.2288,
+      "longitude": 106.8656,
+      "imageUrl": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=200&fit=crop",
+      "etaToPickup": "18 min"
     }
   ],
   "filterOptions": {
